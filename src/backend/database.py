@@ -154,20 +154,8 @@ initial_activities = {
         "participants": ["isabella@mergington.edu", "lucas@mergington.edu"]
     },
     "Manga Maniacs": {
-        "description": "Weekly tournament for serious chess players with rankings",
-        "schedule": "Sundays, 2:00 PM - 5:00 PM",
-        "schedule_details": {
-            "days": ["Sunday"],
-            "start_time": "14:00",
-            "end_time": "17:00"
-        },
-        "max_participants": 16,
-        "participants": ["william@mergington.edu", "jacob@mergington.edu"]
-    }
-}
-    "Manga Maniacs": {
-        "description": "Explore the fantastic stories of the most interesting characters from Japanese Manga (graphic novels).",
-        "schedule": "Tuesdays, 7:00 PM",
+        "description": "Leap into a world of manga and anime-inspired heroes, epic adventures, and unforgettable stories! Share your favorite characters, dream up daring quests, and bring imaginative tales to life with fellow fans.",
+        "schedule": "Tuesdays at 7pm",
         "schedule_details": {
             "days": ["Tuesday"],
             "start_time": "19:00",
@@ -176,6 +164,7 @@ initial_activities = {
         "max_participants": 15,
         "participants": []
     }
+}
 
 initial_teachers = [
     {
